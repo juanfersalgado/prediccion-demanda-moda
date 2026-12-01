@@ -1,0 +1,24 @@
+# Entorno y caches
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.ruff_cache/
+
+# Archivos locales sensibles o temporales
+.env
+.env.*
+!.env.example
+*.xlsx
+*.xls
+*.xlsm
+*.tmp
+~$*
+
+# Sistema operativo y editor
+.DS_Store
+Thumbs.db
+.vscode/*.code-workspace
+
+# Los CSV solo se agregan tras verificar que estén anonimizados.
